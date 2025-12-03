@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Paradice -  las mejores comidas rapidas</title>
+    <link rel="stylesheet" href="./css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Encabezado de la página -->
+     <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>🍔 Fast Paradice </h1> <!--window + punto(.) emojis-->
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#promociones">promociones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+     </header>
+        <!-- Sección del hero -->
+         <section id="Inicio" class="hero">
+            <div class="hero-content">
+                <h2>Bienvenido a Fast Food Paradice</h2>
+                <p>Las mejores hamburguesas, Pizzas y mas en la ciudad de barranquilla</p>
+                <button class="cta-button">Ordena ahora</button>
+            </div>
+         </section>
+            <!-- Sección del menú -->
+            <section id="menu" class="menu-section">
+                <h2 class="section-title">Nuestro Menú</h2>
+                <div class="menu-grid">
+                    <!--hamburguesas-->
+                    <div class="menu-card">
+                        <img src="https://images.unsplash.com/photo-1654878910519-b6117fbd5a41?q=80&w=1142&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="hambuerguesa clasica">
+                        <div class="card-content">
+                            <h3>Hamburguesa Clásica</h3>
+                            <p>Carne jugosa, queso cheddar, lechuga, tomate y nuestra salsa especial.</p>
+                            <span class="price">$12.000</span>
+                            <button class="order-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <!--pizza deliciosas-->
+                    <div class="menu-card">
+                        <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?q=80&w=1176&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="pizza deliciosas">
+                        <div class="card-content"> 
+                            <h3>Pizza Pepperoni</h3>
+                            <p>Masa crujiente, salsa de tomate, queso mozzarella y pepperoni fresco.</p>
+                            <span class="price">$20.000</span>
+                            <button class="order-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <!--papas fritas-->
+                    <div class="menu-card">
+                        <img src="https://gran.luchito.com/wp-content/uploads/2024/11/Hero-Homemade-chips-826x400.jpg" alt="papas fritas">
+                        <div class="card-content"> 
+                            <h3>Papas Fritas</h3>
+                            <p>Papas doradas y crujientes servidas con salsa de tu elección.</p>
+                            <span class="price">$15.000</span>
+                            <button class="order-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <!--pollo frito-->
+                    <div class="menu-card">
+                        <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="pollo frito">
+                        <div class="card-content"> 
+                            <h3>Pollo Frito</h3>
+                            <p>Tiernas piezas de pollo empanizadas y fritas hasta quedar doradas.</p>
+                            <span class="price">$15.000</span>
+                            <button class="order-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <!--salchipapa-->
+                    <div class="menu-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJW6q1VA15_BuQ1sFF6_JFzB67ap6ZhKpH1Q&s" alt="salchipapa">
+                        <div class="card-content"> 
+                            <h3>Salchipapa</h3>
+                            <p>Salchichas jugosas y papas fritas crujientes con salsas variadas.</p>
+                            <span class="price">$15.000</span>
+                            <button class="order-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    <!--perro caliente-->
+                    <div class="menu-card">
+                        <img src="https://images.unsplash.com/photo-1638368593249-7cadb261e8b3?q=80&w=691&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="perro caliente">
+                        <div class="card-content"> 
+                            <h3>Perro Caliente</h3>
+                            <p>Salchicha jugosa en pan suave con aderezos clásicos.</p>
+                            <span class="price">$10.000</span>
+                            <button class="order-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de promociones -->
+
+            <section id="promociones" class="promo-section">
+                <h2 class="section-title">Promociones Especiales</h2>
+                <div class="promo-container">
+                    <div class="promo-card">
+                        <h3>🎉Combo Familiar</h3>
+                        <p>2 Hamburguesas, 2 Pizzas medianas y 4 Bebidas</p>
+                        <span class="promo-price">$70.000</span>
+                    </div>
+                    <div class="promo-card">
+                        <h3>🍕Martes de Pizza Familiar</h3>
+                        <p>20% de descuento en todas las órdenes realizadas entre 2 PM y 5 PM</p>
+                        <span class="promo-price">!Oferta Limitada!</span>
+                    </div>
+                </div>
+            </section>
+            <!-- Sección de contacto -->
+             <footer id="contacto">
+
+                <div class="footer-contect">
+
+                    <div class="footer-section">
+                        <h3>Contactenos</h3>
+                        <p>📱 Telefono: (57+)3243706956</p>
+                        <p>📩 Email: yeisonquilindo579@gmail.com</p>
+                        <p>📍 Vereda Majo - Garzón Huila</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Horarios</h3>
+                        <p> lunes a Viernes 6:00PM a 11:00PM</p>
+                        <p> Sabado a domingo 4:00PM a 11:00PM</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Síguenos</h3>
+                        <p>
+                            <i class="fa-brands fa-facebook"> Facebook </i>
+                        </p>
+                        <p>
+                                <i class="fa-brands fa-instagram"> Instagram </i> 
+                            </p>
+                            <p> 
+                                <i class="fa-brands fa-twitter"> Twitter </i>
+                            </p>
+                        </div>
+                </div>
+                    <div class="footer-buttom">
+                        <p>&copy;2025 Fast Food Paradice. Todos los Derechos reservados</p>  
+                    </div>
+                
+             </footer>
+</body>
+</html>
