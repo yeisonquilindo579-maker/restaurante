@@ -19,6 +19,7 @@
                 <li><a href="#menu">Menú</a></li>
                 <li><a href="#promociones">promociones</a></li>
                 <li><a href="#contacto">Contacto</a></li>
+                <li><a href="carrito"><i class="fa-solid fa-cart-shopping"><span id="cart-count" class="cart-count">0</span></i></a></li>
             </ul>
         </nav>
      </header>
@@ -34,6 +35,7 @@
             <section id="menu" class="menu-section">
                 <h2 class="section-title">Nuestro Menú</h2>
                 <div class="menu-grid">
+                
                     <!--hamburguesas-->
                     <div class="menu-card">
                         <img src="https://images.unsplash.com/photo-1654878910519-b6117fbd5a41?q=80&w=1142&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="hambuerguesa clasica">
@@ -41,7 +43,10 @@
                             <h3>Hamburguesa Clásica</h3>
                             <p>Carne jugosa, queso cheddar, lechuga, tomate y nuestra salsa especial.</p>
                             <span class="price">$12.000</span>
-                            <button class="order-btn">Agregar al Carrito</button>
+                            <button class="order-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar al Carrito
+                            </button>
                         </div>
                     </div>
                     <!--pizza deliciosas-->
@@ -51,7 +56,10 @@
                             <h3>Pizza Pepperoni</h3>
                             <p>Masa crujiente, salsa de tomate, queso mozzarella y pepperoni fresco.</p>
                             <span class="price">$20.000</span>
-                            <button class="order-btn">Agregar al Carrito</button>
+                           <button class="order-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar al Carrito
+                            </button>
                         </div>
                     </div>
                     <!--papas fritas-->
@@ -61,7 +69,10 @@
                             <h3>Papas Fritas</h3>
                             <p>Papas doradas y crujientes servidas con salsa de tu elección.</p>
                             <span class="price">$15.000</span>
-                            <button class="order-btn">Agregar al Carrito</button>
+                            <button class="order-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar al Carrito
+                            </button>
                         </div>
                     </div>
                     <!--pollo frito-->
@@ -71,7 +82,10 @@
                             <h3>Pollo Frito</h3>
                             <p>Tiernas piezas de pollo empanizadas y fritas hasta quedar doradas.</p>
                             <span class="price">$15.000</span>
-                            <button class="order-btn">Agregar al Carrito</button>
+                            <button class="order-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar al Carrito
+                            </button>
                         </div>
                     </div>
                     <!--salchipapa-->
@@ -81,7 +95,10 @@
                             <h3>Salchipapa</h3>
                             <p>Salchichas jugosas y papas fritas crujientes con salsas variadas.</p>
                             <span class="price">$15.000</span>
-                            <button class="order-btn">Agregar al Carrito</button>
+                            <button class="order-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar al Carrito
+                            </button>
                         </div>
                     </div>
                     <!--perro caliente-->
@@ -91,7 +108,10 @@
                             <h3>Perro Caliente</h3>
                             <p>Salchicha jugosa en pan suave con aderezos clásicos.</p>
                             <span class="price">$10.000</span>
-                            <button class="order-btn">Agregar al Carrito</button>
+                            <button class="order-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar al Carrito
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -148,5 +168,9 @@
                     </div>
                 
              </footer>
-</body>
+
+             <!--mensaje de carrito toast -->
+                <div id="toast" class="toast">Producto agregado al carrito</div>
+
+                <script src="java.js"></script>
 </html>
